@@ -18,7 +18,7 @@
    "en",
    "pt"
   ],
-  "actualizado": "2026-10-16T18:35:15.665Z"
+  "actualizado": "2026-12-23T12:56:49.062Z"
  },
  "secciones": [
   {
@@ -214,9 +214,9 @@
       "pt": "Café da manhã tipo buffet"
      },
      "descripcion": {
-      "es": "Todos los días en Las Vasijas Restaurante.",
-      "en": "Every day at Las Vasijas Restaurant.",
-      "pt": "Todos os dias no restaurante Las Vasijas."
+      "es": "**25 de diciembre y 1 de enero: de 7:00 a 10:30 h**\nTodos los días en Las Vasijas Restaurante.",
+      "en": "**December 25 and January 1: 7:00 a.m. to 10:30 a.m.**\nEvery day at Las Vasijas Restaurant.",
+      "pt": "**25 de dezembro e 1º de janeiro: das 7h às 10h30**\nTodos os dias no restaurante Las Vasijas."
      },
      "horario": {
       "es": "Lun a vie 6:30 a 10:00 h · Sáb, dom 7:00 a 10:30 h",
@@ -270,6 +270,11 @@
       "en": "Fri and Sat from 8:00 p.m. to 12:00 a.m.",
       "pt": "Sex e sáb: das 20h à meia-noite"
      },
+     "aviso": {
+      "es": "Temporalmente cerrado. Reabre el 5 de marzo. El 24 y el 31 de diciembre abre solo para las cenas especiales.",
+      "en": "Temporarily closed. Reopens on March 5. On December 24 and 31, open only for the special holiday dinners.",
+      "pt": "Temporariamente fechado. Reabre em 5 de março. Nos dias 24 e 31 de dezembro, abre somente para os jantares especiais."
+     },
      "whatsapp": "5491131353023",
      "link": "https://sheratonpilar.github.io/menu/carta/don-giovanni/",
      "link_texto": {
@@ -311,9 +316,9 @@
       "pt": "Lobby Bar"
      },
      "descripcion": {
-      "es": "Cafetería, pastelería, sándwiches, ensaladas, platos principales y cocktails. Sin reserva previa.",
-      "en": "Coffee, pastries, sandwiches, salads, main courses, and cocktails. No reservation required.",
-      "pt": "Cafés, confeitaria, sanduíches, saladas, pratos principais e coquetéis. Não é necessário fazer reserva."
+      "es": "**24 y 31 de diciembre: de 8:00 a 20:00 h**\nCafetería, pastelería, sándwiches, ensaladas, platos principales y cocktails. Sin reserva previa.",
+      "en": "**December 24 and 31: 8:00 a.m. to 8:00 p.m.**\nCoffee, pastries, sandwiches, salads, main courses, and cocktails. No reservation required.",
+      "pt": "**24 e 31 de dezembro: das 8h às 20h**\nCafés, confeitaria, sanduíches, saladas, pratos principais e coquetéis. Não é necessário fazer reserva."
      },
      "horario": {
       "es": "Dom a jue 8:00 a 00:00 h · Vie y sáb 8:00 a 2:00 h",
@@ -362,10 +367,15 @@
       "en": "Poolside bar: snacks, drinks, and dishes to suit all tastes. No reservation required, available only to hotel guests.",
       "pt": "Bar da piscina: petiscos, bebidas e pratos para todos os gostos. Não é necessário fazer reserva, disponível apenas para hóspedes do hotel."
      },
+     "horario": {
+      "es": "Todos los días de 11:00 a 20:00 h",
+      "en": "Every day from 11:00 a.m. to 8:00 p.m.",
+      "pt": "Todos os dias, das 11h às 20h"
+     },
      "aviso": {
-      "es": "Temporalmente cerrado, disponible solo en temporada de verano.",
-      "en": "Temporarily closed, available only during the summer season.",
-      "pt": "Temporariamente fechado, disponível apenas durante a temporada de verão."
+      "es": "Solo en temporada de verano",
+      "en": "Summer season only",
+      "pt": "Somente durante a temporada de verão"
      }
     }
    ]
@@ -392,9 +402,9 @@
       "pt": "Health & Spa"
      },
      "descripcion": {
-      "es": "Incluye dos piscinas (una cubierta climatizada y otra al aire libre), Sheraton Fitness, vestuarios, saunas, baños de vapor, hidromasaje, gabinetes de masajes, sala de relax y sala de juegos.\nRecuerde presentar las tarjetas celestes entregadas al momento del check-in, para canjearlas por toallas en la recepción del spa.",
-      "en": "It includes two swimming pools (one heated indoor and one outdoor), Sheraton Fitness, changing rooms, saunas, steam rooms, a whirlpool, massage rooms, a relaxation room, and a game room.\n\nRemember to present the blue cards you received at check-in to exchange them for towels at the spa reception.",
-      "pt": "O spa inclui duas piscinas (uma coberta e aquecida e outra ao ar livre), academia Sheraton Fitness, vestiários, saunas, banhos de vapor, banheira de hidromassagem, salas de massagem, sala de relaxamento e sala de jogos.\n\nLembre-se de apresentar os cartões azuis que você recebeu no check-in para trocá-los por toalhas na recepção do spa."
+      "es": "**24 y 31 de diciembre: de 7:00 a 20:00 h**\nIncluye dos piscinas (una cubierta climatizada y otra al aire libre), Sheraton Fitness, vestuarios, saunas, baños de vapor, hidromasaje, gabinetes de masajes, sala de relax y sala de juegos.\nRecuerde presentar las tarjetas celestes entregadas al momento del check-in, para canjearlas por toallas en la recepción del spa.",
+      "en": "**December 24 and 31: 7:00 a.m. to 8:00 p.m.**\nIt includes two swimming pools (one heated indoor and one outdoor), Sheraton Fitness, changing rooms, saunas, steam rooms, a whirlpool, massage rooms, a relaxation room, and a game room.\n\nRemember to present the blue cards you received at check-in to exchange them for towels at the spa reception.",
+      "pt": "**24 e 31 de dezembro: das 7h às 20h**\nO spa inclui duas piscinas (uma coberta e aquecida e outra ao ar livre), academia Sheraton Fitness, vestiários, saunas, banhos de vapor, banheira de hidromassagem, salas de massagem, sala de relaxamento e sala de jogos.\n\nLembre-se de apresentar os cartões azuis que você recebeu no check-in para trocá-los por toalhas na recepção do spa."
      },
      "horario": {
       "es": "Lun a vie 7:00 a 22:00 h · Sáb 8:00 a 22:00 h · Dom y feriados 8:00 a 20:00 h",
@@ -433,9 +443,9 @@
       "pt": "Piscina exterior de 240 m² e piscina infantil. Dispõe ainda de solário seco e molhado. Guarda-vidas de serviço durante a temporada de verão. Daybeds disponíveis mediante um custo adicional: por favor, informe-se na receção do Health & Spa."
      },
      "horario": {
-      "es": "De 10:00 a 20:00 h",
-      "en": "From 10:00 a.m. to 8:00 p.m.",
-      "pt": "Das 10h às 20h"
+      "es": "De 9:00 a 20:00 h",
+      "en": "From 9:00 a.m. to 8:00 p.m.",
+      "pt": "Das 9h às 20h"
      },
      "aviso": {
       "es": "Solo durante temporada de verano con guardavidas (de octubre hasta abril)",
@@ -557,9 +567,9 @@
       "pt": "Clube Infantil Sheratoons"
      },
      "descripcion": {
-      "es": "Actividades recreativas guiadas por nuestros profesores, pensadas para niños de 6 a 12 años (los menores de 6 años pueden participar acompañados por un adulto). Las propuestas incluyen juegos al aire libre, manualidades, talleres creativos y actividades deportivas.\n\nTambién contamos con un salón Sheratoons, equipado con videojuegos (Wii, PlayStation 5 y arcade), ping pong, plaza blanda para bebés y más. En fechas especiales, organizamos actividades temáticas como búsqueda de huevos de Pascua o manualidades para el Día del Padre, Día de la Madre o Halloween.",
-      "en": "Recreational activities led by our instructors, designed for children aged 6 to 12 (children under 6 can participate accompanied by an adult). These include outdoor games, crafts, creative workshops, and sports activities.\n\nWe also have a Sheratoons room, equipped with video games (Wii, PlayStation 5, and arcade games), ping pong, a soft play area for babies, and more. On special occasions, we organize themed activities such as Easter egg hunts or crafts for Father's Day, Mother's Day, or Halloween.",
-      "pt": "Atividades recreativas conduzidas por nossos instrutores, voltadas para crianças de 6 a 12 anos (crianças menores de 6 anos podem participar acompanhadas por um adulto). Essas atividades incluem jogos ao ar livre, artesanato, oficinas criativas e atividades esportivas.\n\nTambém contamos com uma sala Sheratoons, equipada com videogames (Wii, PlayStation 5 e jogos de arcade), mesa de pingue-pongue, área de recreação acolchoada para bebês e muito mais. Em ocasiões especiais, organizamos atividades temáticas, como caça aos ovos de Páscoa ou oficinas de artesanato para o Dia dos Pais, Dia das Mães ou Halloween."
+      "es": "**24 y 31 de diciembre: de 12:00 a 19:30 h**\n**25 de diciembre y 1 de enero: de 11:00 a 20:00 h**\nActividades recreativas guiadas por nuestros profesores, pensadas para niños de 6 a 12 años (los menores de 6 años pueden participar acompañados por un adulto). Las propuestas incluyen juegos al aire libre, manualidades, talleres creativos y actividades deportivas.\n\nTambién contamos con un salón Sheratoons, equipado con videojuegos (Wii, PlayStation 5 y arcade), ping pong, plaza blanda para bebés y más. En fechas especiales, organizamos actividades temáticas como búsqueda de huevos de Pascua o manualidades para el Día del Padre, Día de la Madre o Halloween.",
+      "en": "**December 24 and 31: 12:00 p.m. to 7:30 p.m.**\n**December 25 and January 1: 11:00 a.m. to 8:00 p.m.**\nRecreational activities led by our instructors, designed for children aged 6 to 12 (children under 6 can participate accompanied by an adult). These include outdoor games, crafts, creative workshops, and sports activities.\n\nWe also have a Sheratoons room, equipped with video games (Wii, PlayStation 5, and arcade games), ping pong, a soft play area for babies, and more. On special occasions, we organize themed activities such as Easter egg hunts or crafts for Father's Day, Mother's Day, or Halloween.",
+      "pt": "**24 e 31 de dezembro: das 12h às 19h30**\n**25 de dezembro e 1º de janeiro: das 11h às 20h**\nAtividades recreativas conduzidas por nossos instrutores, voltadas para crianças de 6 a 12 anos (crianças menores de 6 anos podem participar acompanhadas por um adulto). Essas atividades incluem jogos ao ar livre, artesanato, oficinas criativas e atividades esportivas.\n\nTambém contamos com uma sala Sheratoons, equipada com videogames (Wii, PlayStation 5 e jogos de arcade), mesa de pingue-pongue, área de recreação acolchoada para bebês e muito mais. Em ocasiões especiais, organizamos atividades temáticas, como caça aos ovos de Páscoa ou oficinas de artesanato para o Dia dos Pais, Dia das Mães ou Halloween."
      },
      "horario": {
       "es": "Sáb 12:00 a 20:00 h · Dom 11:00 a 17:00 h · Fines de semana y todos los días durante vacaciones de invierno o verano.",
