@@ -18,7 +18,7 @@
    "en",
    "pt"
   ],
-  "actualizado": "2026-12-23T13:58:58.978Z"
+  "actualizado": "2026-12-23T18:23:18.481Z"
  },
  "secciones": [
   {
@@ -188,6 +188,24 @@
       "es": "Su habitación cuenta con caja fuerte sin cargo para guardar dinero y objetos de valor. Las instrucciones de uso se encuentran en un adhesivo en la puerta de la caja fuerte.",
       "en": "Your room has a complimentary safe for storing money and valuables. Instructions are provided on a sticker on the safe door.",
       "pt": "Seu quarto conta com um cofre sem custo adicional para guardar dinheiro e objetos de valor. As instruções de uso estão em um adesivo na porta do cofre."
+     }
+    },
+    {
+     "id": "mascotas",
+     "nombre": {
+      "es": "Mascotas",
+      "en": "Pets",
+      "pt": "Animais de estimação"
+     },
+     "descripcion": {
+      "es": "Aceptamos perros de hasta 10 kg, con cupo limitado y formulario de responsabilidad firmado.\n**Puede circular con su perro por:** lobby, ascensor, áreas comunes y jardín, siempre con correa o en brazos.\n**Restaurantes:** en temporada de verano, en las terrazas de Las Vasijas, Don Giovanni, La Federala y Lobby Bar. El resto del año, solo en Lobby Bar, sujeto a disponibilidad.\n**Tenga en cuenta:** no puede quedar solo en la habitación. Coordine la limpieza con anticipación, ya que no puede estar presente durante el servicio. Le pedimos recoger sus necesidades en el jardín.",
+      "en": "We welcome dogs up to 10 kg, subject to limited availability and a signed liability form.\n**Where you can take your dog:** lobby, elevator, common areas, and garden, always on a leash or carried.\n**Restaurants:** during the summer season, on the terraces of Las Vasijas, Don Giovanni, La Federala, and Lobby Bar. The rest of the year, only at Lobby Bar, subject to availability.\n**Please note:** your dog cannot be left alone in the room. Arrange room cleaning in advance, as your dog cannot be present during the service. Please clean up after your dog in the garden.",
+      "pt": "Aceitamos cães de até 10 kg, com vagas limitadas e termo de responsabilidade assinado.\n**Onde pode circular com seu cão:** lobby, elevador, áreas comuns e jardim, sempre na guia ou no colo.\n**Restaurantes:** na temporada de verão, nos terraços do Las Vasijas, Don Giovanni, La Federala e Lobby Bar. No restante do ano, somente no Lobby Bar, sujeito à disponibilidade.\n**Observe:** seu cão não pode ficar sozinho no quarto. Combine a limpeza com antecedência, pois ele não pode estar presente durante o serviço. Pedimos que recolha as necessidades dele no jardim."
+     },
+     "dato": {
+      "es": "Marque 0",
+      "en": "Dial 0",
+      "pt": "Disque 0"
      }
     }
    ]
